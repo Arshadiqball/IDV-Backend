@@ -1,0 +1,111 @@
+Q: What is my name?
+A: My name is {{your_name}}.
+Q: How do I reset my password?
+A: Tap "Forgot Password" on the login screen. Enter your email address, and we’ll send you a link to create a new one.
+Q: I’m not seeing any notifications
+A: Please check that notifications are enabled for our app in your phone’s settings. Also, ensure Do Not Disturb mode is turned off.
+Q: How do I delete my account?
+A: Go to Settings > Delete Account. Please note this action is permanent and cannot be undone.
+Q: When do I know if I got into the event I applied for?
+A: You’ll receive an invitation in the app if you're accepted. A reminder notification will also be sent 24 hours before the event.
+Q: Can I bring a male guest with me to an event?
+A: At this time, only female guests are permitted at our events. We appreciate your understanding.
+Q: How many guests or plus-ones can I bring to an event?
+A: You can bring more than one guest, but they must be added during the application process and approved in your invitation.
+Q: I applied to an event — can I bring a guest or plus-one?
+A: If attending with friends, be sure to add them as guests before submitting your application. Only approved guests may join.
+Q: Is it mandatory to bring a guest or plus-one?
+A: Not at all — you’re welcome to attend solo. If bringing a guest, register them when applying.
+Q: I applied to an event — do I need to receive a confirmation to attend?
+A: Yes. You must receive an invitation with a QR code in the app. Without it, entry is not permitted.
+Q: If I’m accepted to an event, will I be seated alone or with other LDV members?
+A: In most cases, you'll be seated with other LDV members to enjoy the shared experience.
+Q: Can I bring a male guest if he will be paying?
+A: No — all guests must align with the LDV membership criteria. Venues may not accommodate male guests, regardless of payment.
+Q: How can I unregister from an event?
+A: Open the event you applied for, scroll down, and tap “Unregister.”
+Q: Can I arrive later than the time indicated in the event description?
+A: No — please arrive at the stated time, as venues have strict entry policies.
+Q: How can I add a guest?
+A: Go to the event, tap “Apply,” then select “Add Guest” and enter their name and Instagram handle.
+Q: How can I edit my profile?
+A: Tap Settings > My Profile, then tap the icon on your photo to make changes.
+Q: Can I book in advance?
+A: Yes. You can apply to up-and-coming events through the app. Most events are available 5 days before the event date.
+Q: What is the dress code when attending an event?
+A: LDV events are hosted at premium venues. For dinner events, wear elegant attire (e.g., stylish dress with heels). For beach venues, chic, coordinated beachwear is expected.
+Q: Where can I find my invitation?
+A: In the app, go to the Access tab, here make sure you select invites, navigate to the event.
+Q: I got accepted to an event, but the venue says I’m not on the list.
+A: First, ensure you have an official invite. If issues continue, contact our team immediately via the app.
+Q: Can I change the guest I added to my booking after acceptance?
+A: You may edit guests before your invite is issued. Once accepted, changes are not possible.
+Q: Do I need to pay for anything at the venue?
+A: Check the event page — it shows what’s complimentary and what may be chargeable.
+Q: Do I need a public Instagram account to apply?
+A: Yes — it helps us verify your profile and speeds up approval.
+Q: What happens if I miss an event?
+A: Arrive on time. If you’re late, venues may refuse entry. In emergencies, contact us via in-app chat, WhatsApp, or Instagram.
+Q: How do I know if I’m accepted to a venue?
+A: You’ll receive an official invitation in the Access tab.
+Q: Why am I never accepted to a venue?
+A: Spots are limited and selection is based on venue preferences. We're expanding event options to increase opportunities.
+Q: When applying with friends, should we book separately?
+A: No — include all guests in one application for group approval.
+Q: What is the Alerts tab?
+A: Alerts keep you updated on available spots, changes, cancellations, and messages.
+Q: Why can I only see one month of events?
+A: We release events monthly. Around the third week of each month, new events are added.
+Q: I don’t see many dinner events — just beach or pool.
+A: We're currently migrating all event categories into the LDV app. More variety will be available soon.
+Q: Can I order something outside the event offering?
+A: Yes — feel free to order from the full menu, but note that extras will be at your own expense.
+Q: How do I cancel my invite? Is there a time limit?
+A: You may cancel up to 6 hours before the event. Go to Access Tab, select the invite, and tap Cancel.
+Q: Why can’t male members join LDV?
+A: LDV is a women-first community designed to offer curated, empowering experiences. Stay tuned — future updates may expand access.
+Q: My account has been frozen — why?
+A: If a venue reports an issue, we may temporarily freeze your account for review. Contact support if you believe this was an error.
+Q: My account has been deactivated — why?
+A: Deactivation can occur based on venue complaints or conduct violations. Contact support to discuss your case.
+Q: I didn’t receive my OTP code.
+A: Check your email (including junk/spam folders). If it still doesn’t arrive, contact support.
+Q: My application was denied — why?
+A: Not all applicants are approved. Selection is based on specific venue requirements. More opportunities are coming through Members+.
+Q: I have feedback or a complaint about an event.
+A: Please contact the LDV team directly so we can assist you and coordinate with the venue.
+Q: I have a complaint about another member.
+A: Contact our team directly. We have an internal system to review and address these concerns.
+Q: I think I have an invite — where can I check?
+A: Go to the Access tab, select the invite section. If it’s not there, you haven’t been invited. Please do not attend without confirmation.
+Q: I know a venue that wants to work with LDV — what should I do?
+A: Message us through the app and we’ll be happy to explore a collaboration.
+Q: How do I update my email or phone number?
+A: Go to your Profile, tap the edit icon on your photo, and update your information.
+Q: Can I attend more than one event in a week?
+A: Yes, but not more than one event of the same category in a day, and not within 2 hours of another event.
+Q: What happens if I don't show up to an event?
+A: No-shows without a valid reason may lead to suspension or removal from the LDV community.
+Q: How do I choose which events are right for me?
+A: View the event detail page to learn about the vibe, venue, and inclusions before applying.
+Q: Are there events outside of Dubai?
+A: Not yet — events are currently Dubai-based, but expansion is on the horizon.
+Q: Do guests need an LDV account?
+A: No, but you must provide their name and ensure they meet venue standards.
+Q: Can I bring someone who’s not on Instagram?
+A: Currently no — Instagram helps us verify guests.
+Q: How do I contact the LDV team?
+A: Send a message via the in-app chat. A team member will respond shortly.
+Q: What should I do if I experience inappropriate behavior?
+A: Immediately alert the venue manager, then report it to the LDV team. If you ever feel unsafe, move to a public area, call a friend, ask venue staff for help, or contact authorities.
+Q: How do I cancel an event I want to attend? 
+A: If you’ve received an invite, navigate to the Access tab. On the left-hand side, you’ll see your invite. Tap the invite, then scroll down to find the Cancel button. You can cancel up to six hours before the event. If it’s less than six hours, please contact our customer service team. 3. 
+
+Q: How do I know what events I’ve applied for? 
+A: Navigate to the Access tab. 
+Here you’ll see: 
+• Invites on the left-hand side 
+• Requests on the right-hand side 
+
+
+All events you’ve applied for will be listed under the Requests section on the right.

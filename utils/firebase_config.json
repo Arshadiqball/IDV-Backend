@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "ladolcevitaentertainment-f2fa4",
+  "private_key_id": "9b890f5036f1ef454fd4e7ee0b1730ce24442978",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCpakL0mRofsCfD\niYax5HS+RhyQ0aqgXwyGMxaIueqp3AEx0OKg1QPogvQsbOQedrKi1Th2iqtw8ikl\nTqV9ESmenb6ATkv+8g9RUSQ3YQgtsIRL+kwZdjFjkp2E9nf76Cdoq/z7oykxfx+l\nHJj5FHC6Xl8zHA3bH2aFcC6xvzT456N6OOfb1cyhty2FFtmIef4e9SWVH5ifbe3V\nWijeUgIpl4o+xKC1pImjMZxU/0clt+idHG/+nWcE8Xv/agDCHldJ2zDp/VeDp2tw\ns2ghASfdgeMib/avw2K5OZ3fuoCr26afUiEIdIXQqU8eDmnj5QGmBSsqXoLGz1CQ\nhP3nAHcTAgMBAAECggEABHBdfxWF4DUC4wuMRRv5zRnUL3KMQyB1GQ0R9uom0mWK\nfc4of1NQLhGZqTz/KycsCLqH0gn8clH+BFVlCPu1TfZ5zS3VWEGVEingm4zbedWp\nWb5Iq9Vzd4BEx/zslDlMfbXH7qX4ndc5XTT8cxuh1S2aK/d9C3PtVpYOZdI0kUhM\nOPtpaCST64t384XElMJkz4Hag04vJRjrzCkKY8Qntqz1+mrE4u8xmEeKQ5qocONz\n4YsjdQAXybqUcpONyiOiP0AVJe6nZACYcaXaXz0XQ079rrpU0QzjPwT5CZdqERxS\nZJcrroKUxc1sHM8fNARU9QpzYArdCYyixOakDPGxQQKBgQDXeKrcDqigZy5NGw3R\nmpr0i/7KKQ31IPnd71kFIQLFfk1ES2OyP9UzAsUf0WLgpz5wuIiO7rkOBUAVvOPA\nA+iGJmp+eSK/BZjeHI3ZIgKkbYEUFyuWtrj4Ek5mCJlr4mNnPVOzwO2eSj1cvQfV\n8hd2CI082i69g0wTu2hjNQQiQQKBgQDJR+bkIyZa8qTH0R5Cg8C9Ao0aBpBXcdI5\nO2Dkm1yVOYOSmPKqE03OUbzV5IBkE7KG4FNs9KCSRe4/piLowWCSKxGfSA8/kOr6\nnqsu+Rxnf94S5M057LX91d9CF7bPrvMXXfvmzfw9dr0o7wRW/6mSEcqo13fwiRvG\nwN/vT9pcUwKBgCvRzm2STZjRYwkrR1QpLPouvlI+pygC3M3VrzTr0bR4Sx5odo35\njVIibhRacNFfMcOaw6rNwbSoPLAvCeIy6Ube6SlvWTGf4cbJ588Qq5jk7Cs5yxOL\ndXJ9xpPZi9n04GJOhoc35Rsb3f7OMpm/8iV+97o4ZOkFmqMoqcIDNiQBAoGAZ6hu\n4Ti07QufDwTEF68wmGZy8l9FALOudyj8Sl80e+lFuD6qYipU3Jc9r83gzSlTvKBU\ndn05IHuBKihOPB4ytLQXfDcpGyxvxyflsug515eDb6mDg3xDcXkuZCRAUo6fxH3z\nV7bnW2QGIMmPK5q44m/lNbTZoPeLZX05Fk7Cft8CgYEAr74M0W9bOtu57DM86fru\nmk4XPLH9/Xsiv/+AhiwnnlUKO0x9TnbUCIWclBf0bGPh6gm/uDQCD0iso9KpGMpn\noLWreqQ/gigtotPYKY0ZTZK/wAF/dZ9FjLF+HahYS/azc1JJrh7PPdQ9yUTfUg65\nvRnqgMiYxSR9Y3U55mQV8z0=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-xwmbh@ladolcevitaentertainment-f2fa4.iam.gserviceaccount.com",
+  "client_id": "106084316429064510096",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-xwmbh%40ladolcevitaentertainment-f2fa4.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
